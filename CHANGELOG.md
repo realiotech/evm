@@ -8,6 +8,7 @@
 - Migrated evmos/go-ethereum to cosmos/go-ethereum
 - Migrated evmos/cosmos-sdk to cosmos/cosmos-sdk
 - [\#95](https://github.com/cosmos/evm/pull/95) Bump up ibc-go from v8 to v10
+- [\#13](https://github.com/realiotech/evm/pull/13) Bump indirect github.com/ulikunitz/xz from v0.5.11 to v0.5.18 (GHSA-rrhf-9jxj-634p)
 
 ### BUG FIXES
 
